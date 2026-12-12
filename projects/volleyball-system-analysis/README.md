@@ -1,7 +1,7 @@
 # Volleyball System Analysis
 
 ## Purpose
-Analyzes NCAA Division I women’s volleyball season data to build position and participation benchmarks and identify evidence consistent with different team systems.
+Analyzes Division I women’s volleyball season data to build position and participation benchmarks and identify evidence consistent with different team systems.
 
 ## Data and workflow
 The notebook obtains three 2025 CSV files when they are not already present: player-season, team-season, and player-match data. It calculates player roles and participation measures, summarizes team and player patterns, and creates tables and figures under `volleyball_outputs/`.
