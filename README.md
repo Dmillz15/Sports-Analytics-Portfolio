@@ -29,7 +29,3 @@ Builds position and participation benchmarks and estimates team system patterns 
 - **Python:** pandas, NumPy, Matplotlib, Seaborn, SciPy, scikit-learn
 - **Interactive visualization:** Dash and Plotly
 - **Analytics:** data cleaning and joins, feature engineering, cross-validation, classification and regression, correlation analysis, performance metrics, and data visualization
-
-## Reproducibility
-
-The notebooks are included, but source datasets are not bundled in this portfolio. Each project README lists the input files or source links and any known setup notes.
