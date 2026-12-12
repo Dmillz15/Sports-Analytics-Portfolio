@@ -1,6 +1,6 @@
 # Sport Analytics Portfolio
 
-Hi, I’m **[Your Name]**, an aspiring sport analytics professional interested in using data to answer practical questions in sport. This portfolio brings together my NFL and volleyball projects, from player evaluation and performance metrics to interactive dashboards and team analysis.
+Hi, I’m Davin, an aspiring sport analytics professional interested in using data to answer practical questions in sport. This portfolio brings together my NFL and volleyball projects, from player evaluation and performance metrics to interactive dashboards and team analysis.
 
 ## Projects
 
@@ -30,11 +30,6 @@ Builds position and participation benchmarks and estimates team system patterns 
 - **Interactive visualization:** Dash and Plotly
 - **Analytics:** data cleaning and joins, feature engineering, cross-validation, classification and regression, correlation analysis, performance metrics, and data visualization
 
-## Contact
-
-- **Email:** [Your email]
-- **LinkedIn:** [Your LinkedIn URL]
-
 ## Reproducibility
 
-The notebooks are included, but source datasets are not bundled in this portfolio. Each project README lists the input files or source links and any known setup notes. Please follow the applicable dataset terms and avoid committing restricted or personal data.
+The notebooks are included, but source datasets are not bundled in this portfolio. Each project README lists the input files or source links and any known setup notes.
