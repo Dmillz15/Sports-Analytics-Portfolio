@@ -1,6 +1,6 @@
 # Sport Analytics Portfolio
 
-Hi, I’m Davin, an aspiring sport analytics professional interested in using data to answer practical questions in sport. This portfolio brings together my NFL and volleyball projects, from player evaluation and performance metrics to interactive dashboards and team analysis.
+Hello, I’m Davin, an aspiring analytics professional interested in using data to answer practical questions in sport. This portfolio brings together my most recent projects, from player evaluation and performance metrics to interactive dashboards and team analysis. There are definitely more to come so be on the lookout.
 
 ## Projects
 
